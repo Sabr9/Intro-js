@@ -7,7 +7,7 @@ app.get('/', (req, res) => res.send('welcome to user API!'));
 app.post('/register',(req, res) => {
     const{name, email} = req.body;
     if (!name || !email) return res.status(400).json({error: 'Missing field'});
-    res.status(201).json({ message: `Registered: ${name} (${email})`});
+    res.status(201).json({ message: `Registered: ${name} (${email})`}); 
 });
 
 app.get('/user/:id', (req, res) => {
